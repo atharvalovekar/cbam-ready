@@ -1,0 +1,13 @@
+[project]
+name = "cbam-ready"
+version = "0.1.0"
+description = "CBAM embedded-emissions and certificate-cost calculator for Indian steel and aluminium exporters"
+requires-python = ">=3.10"
+dependencies = ["openpyxl>=3.1", "streamlit>=1.35", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

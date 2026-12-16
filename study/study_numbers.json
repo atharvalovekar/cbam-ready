@@ -1,0 +1,45 @@
+{
+  "per_route": {
+    "BF-BOF hot-rolled coil": {
+      "see": 1.72,
+      "eur_per_t_at_60": 103.3,
+      "eur_per_t_at_80": 137.7,
+      "eur_per_t_at_100": 172.2
+    },
+    "Coal DRI + EAF billets": {
+      "see": 2.45,
+      "eur_per_t_at_60": 147.2,
+      "eur_per_t_at_80": 196.3,
+      "eur_per_t_at_100": 245.4
+    },
+    "Scrap EAF billets": {
+      "see": 0.04,
+      "eur_per_t_at_60": 2.2,
+      "eur_per_t_at_80": 2.9,
+      "eur_per_t_at_100": 3.7
+    },
+    "Primary aluminium": {
+      "see": 1.77,
+      "eur_per_t_at_60": 106.2,
+      "eur_per_t_at_80": 141.6,
+      "eur_per_t_at_100": 177.0
+    }
+  },
+  "eur_million_if_all_4.03Mt_on_route": {
+    "BF-BOF hot-rolled coil": {
+      "60": 416.0,
+      "80": 555.0,
+      "100": 694.0
+    },
+    "Coal DRI + EAF billets": {
+      "60": 593.0,
+      "80": 791.0,
+      "100": 989.0
+    },
+    "Scrap EAF billets": {
+      "60": 9.0,
+      "80": 12.0,
+      "100": 15.0
+    }
+  }
+}
